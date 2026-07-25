@@ -1,0 +1,753 @@
+/* ===================================
+   MARVEL AI PORTFOLIO STYLE
+=================================== */
+
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+
+}
+
+
+
+body{
+
+    background:#050505;
+
+    color:white;
+
+    overflow-x:hidden;
+
+}
+
+
+
+
+/* ===============================
+   LOADER
+================================ */
+
+
+#loader{
+
+    position:fixed;
+
+    width:100%;
+
+    height:100vh;
+
+    background:#000;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:9999;
+
+}
+
+
+
+#loader h1{
+
+    color:#ff0000;
+
+    font-size:60px;
+
+    letter-spacing:8px;
+
+    text-shadow:
+
+    0 0 20px red,
+    0 0 50px red;
+
+    animation:pulse 1s infinite alternate;
+
+}
+
+
+
+@keyframes pulse{
+
+    from{
+
+        opacity:.5;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+
+
+
+
+/* ===============================
+   NAVBAR
+================================ */
+
+
+header{
+
+    position:fixed;
+
+    top:0;
+
+    width:100%;
+
+    z-index:1000;
+
+    background:rgba(0,0,0,0.7);
+
+    backdrop-filter:blur(15px);
+
+}
+
+
+
+nav{
+
+    width:90%;
+
+    margin:auto;
+
+    padding:20px 0;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+
+
+.logo{
+
+    color:red;
+
+    font-size:30px;
+
+    font-weight:800;
+
+    letter-spacing:3px;
+
+}
+
+
+
+nav ul{
+
+    display:flex;
+
+    list-style:none;
+
+}
+
+
+
+nav ul li{
+
+    margin-left:30px;
+
+}
+
+
+
+nav ul li a{
+
+    text-decoration:none;
+
+    color:white;
+
+    transition:.4s;
+
+}
+
+
+
+nav ul li a:hover{
+
+    color:red;
+
+    text-shadow:0 0 15px red;
+
+}
+
+
+
+
+
+
+
+
+/* ===============================
+   HERO SECTION
+================================ */
+
+
+#home{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:space-around;
+
+    align-items:center;
+
+    padding:120px 10%;
+
+}
+
+
+
+.hero-content{
+
+    max-width:600px;
+
+}
+
+
+
+.hero-content h3{
+
+    font-size:30px;
+
+}
+
+
+
+.hero-content h1{
+
+    font-size:65px;
+
+    color:red;
+
+    text-shadow:
+
+    0 0 20px red;
+
+}
+
+
+
+.hero-content h2{
+
+    font-size:28px;
+
+    margin:20px 0;
+
+}
+
+
+
+.hero-content p{
+
+    color:#ccc;
+
+    line-height:2;
+
+}
+
+
+
+
+
+
+
+/* BUTTONS */
+
+
+.buttons{
+
+    margin-top:40px;
+
+}
+
+
+
+.buttons a{
+
+    display:inline-block;
+
+    padding:15px 35px;
+
+    margin-right:15px;
+
+    border-radius:50px;
+
+    background:red;
+
+    color:white;
+
+    text-decoration:none;
+
+    transition:.5s;
+
+}
+
+
+
+.buttons a:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 0 35px red;
+
+}
+
+
+
+
+
+
+
+
+/* ===============================
+   PROFILE IMAGE
+================================ */
+
+
+.hero-image{
+
+    width:420px;
+
+    height:420px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+}
+
+
+
+.hero-image img{
+
+    width:330px;
+
+    height:330px;
+
+    object-fit:cover;
+
+    border-radius:50%;
+
+    border:5px solid red;
+
+    z-index:2;
+
+    box-shadow:
+
+    0 0 30px red,
+    0 0 70px red;
+
+}
+
+
+
+.energy-circle{
+
+    position:absolute;
+
+    width:390px;
+
+    height:390px;
+
+    border-radius:50%;
+
+    border:3px solid red;
+
+    animation:rotate 5s linear infinite;
+
+}
+
+
+
+@keyframes rotate{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+
+
+.badge{
+
+    position:absolute;
+
+    bottom:30px;
+
+    right:20px;
+
+    background:black;
+
+    padding:12px 20px;
+
+    border-radius:30px;
+
+    border:2px solid red;
+
+    box-shadow:0 0 20px red;
+
+    z-index:3;
+
+}
+
+
+
+
+
+/* ===============================
+   SECTION COMMON
+================================ */
+
+
+section{
+
+    padding:100px 10%;
+
+}
+
+
+
+section h2{
+
+    text-align:center;
+
+    font-size:45px;
+
+    color:red;
+
+    margin-bottom:50px;
+
+}
+
+
+
+
+
+
+
+/* ===============================
+   ABOUT
+================================ */
+
+
+.about-box{
+
+    background:rgba(255,255,255,0.05);
+
+    padding:40px;
+
+    border-radius:25px;
+
+    border:1px solid rgba(255,0,0,.3);
+
+    backdrop-filter:blur(20px);
+
+    line-height:2;
+
+}
+
+
+
+.about-box h3{
+
+    color:red;
+
+    font-size:28px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+
+
+
+
+/* ===============================
+   SKILLS
+================================ */
+
+
+.skills-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:30px;
+
+}
+
+
+
+.skill-card{
+
+    background:#111;
+
+    padding:40px;
+
+    text-align:center;
+
+    border-radius:20px;
+
+    border:1px solid #222;
+
+    transition:.5s;
+
+}
+
+
+
+.skill-card:hover{
+
+    transform:translateY(-15px);
+
+    box-shadow:0 0 30px red;
+
+    border-color:red;
+
+}
+
+
+
+.skill-card i{
+
+    font-size:55px;
+
+    color:red;
+
+    margin-bottom:20px;
+
+}
+
+
+
+
+
+
+
+/* ===============================
+   PROJECTS
+================================ */
+
+
+.project-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+    gap:35px;
+
+}
+
+
+
+.project-card{
+
+    background:#111;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    transition:.5s;
+
+}
+
+
+
+.project-card:hover{
+
+    transform:scale(1.05);
+
+    box-shadow:0 0 35px red;
+
+}
+
+
+
+.project-card img{
+
+    width:100%;
+
+    height:230px;
+
+    object-fit:cover;
+
+}
+
+
+
+.project-card h3{
+
+    padding:20px;
+
+}
+
+
+
+.project-card p{
+
+    padding:0 20px 20px;
+
+    color:#ccc;
+
+}
+
+
+
+
+
+
+
+/* ===============================
+   CONTACT
+================================ */
+
+
+.contact-links{
+
+    text-align:center;
+
+}
+
+
+
+.contact-links a{
+
+    display:inline-block;
+
+    padding:15px 30px;
+
+    margin:15px;
+
+    background:#111;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:40px;
+
+    transition:.5s;
+
+}
+
+
+
+.contact-links a:hover{
+
+    background:red;
+
+    box-shadow:0 0 30px red;
+
+}
+
+
+
+.contact-links i{
+
+    margin-right:10px;
+
+}
+
+
+
+
+
+/* FOOTER */
+
+
+footer{
+
+    text-align:center;
+
+    padding:30px;
+
+    background:#000;
+
+    color:#888;
+
+}
+
+
+
+
+
+
+
+/* MOBILE RESPONSIVE */
+
+
+@media(max-width:900px){
+
+
+#home{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+
+
+.hero-content h1{
+
+    font-size:45px;
+
+}
+
+
+
+.hero-image{
+
+    margin-top:50px;
+
+}
+
+
+
+nav ul{
+
+    display:none;
+
+}
+
+
+
+}
